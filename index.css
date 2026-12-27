@@ -1,0 +1,973 @@
+body {
+    background-color: rgb(40, 44, 49);
+    margin: 0;
+}
+
+body main,footer{
+    margin-left: 3rem;
+    margin-right: 3rem;
+    font-family: Plus Jakarta Sans, Inter, sans-serif;;
+}
+
+
+
+/* NAVBAR */
+* {
+    box-sizing: border-box;
+}
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(40, 44, 49);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    border-bottom: 1px solid #E1306C;
+    min-height: 85px;
+}
+
+.nav-left {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+input {
+    display: none;
+}
+
+/* Sidebar */
+
+.toggle {
+    position: relative;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 6;
+}
+
+.mylogo {
+    height: 50px;
+    width: 50px;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    object-fit: cover;
+
+    background: linear-gradient(white, white) padding-box,
+    linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5) border-box;
+}
+
+.para {
+    margin: 2px 0;
+    color: #E8E6E1;
+    font-size: 12px;
+    text-align: center;
+    
+}
+
+.slide {
+    height: 100vh;
+    width: 180px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: grey;
+    transform: translateX(-190px);
+    transition: transform 0.5s ease;
+    z-index: 5;
+}
+
+.slide h1 {
+    text-align: right;
+    padding: 10px 30px 10px 0;
+}
+
+.slide ul {
+    margin-top: 7rem;
+    padding-left: 25px;
+}
+
+.slide ul li {
+    list-style: none;
+}
+
+.slide ul li a {
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.slide ul li a:hover {
+    color: #E1306C;
+    padding-left: 8px;
+}
+
+/* OPEN SIDEBAR */
+
+input:checked ~ .slide {
+    transform: translateX(0);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.links a {
+    color: #E8E6E1;
+    text-decoration: none;
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-size: 18px;
+}
+
+.links a i {
+    color: inherit;
+}
+
+.slide a{
+    
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    margin-top: 1rem;
+}
+
+/* RESUME BUTTON */
+
+.resumeDownloadLink {
+    border: 2px solid #E8E6E1;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.resumeDownloadLink:hover {
+    background-color: rgba(255, 0, 0, 0.384);
+}
+
+
+/* PROFILE SECTION */
+
+#profile {
+    display: flex;
+    width: 100%;
+    
+}
+
+.left-section {
+    display: flex;
+    width: 50%;
+    margin-left: 3rem;
+    min-width: 0;
+    text-align: center;
+}
+
+.left-section .border{
+    
+    margin-right: 1rem;
+    margin-top: 2rem;
+    background-color: #343A46;
+}
+
+.right-section {
+    width: 50%;
+    margin-right: 3rem;
+    min-width: 0;
+}
+
+.myProfile {
+    height: 10rem;
+    width: 10rem;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+#profile a {
+    color: rgb(143, 191, 159);
+    text-decoration: none;
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-size: 13px;
+    margin-right: 10px;
+    border: 1px solid #E1306C;
+    padding: 2px;
+}
+
+.container {
+    display: inline-block;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info h4 {
+    display: inline-block;
+    margin: 5px 0;
+    padding: 5px;
+}
+
+.info p {
+    margin: 5px 0;
+}
+
+
+
+/* Slider of Images */
+ #projects .project-card {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 16px;
+    
+  }
+
+  #projects img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    display: block;
+  }
+
+ 
+
+  #projects .project-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-top: 14px;
+  }
+
+  #projects button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #E1306C;
+    background-color: rgb(40, 44, 49);
+    color: rgb(143, 191, 159);
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  #projects button:hover {
+    background: rgb(70, 75, 82);
+  }
+
+
+  /* How i build app */
+  .box-1{
+    margin: auto;
+    margin-right: 20px;
+    border: 1px solid rgb(70, 75, 82);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+  .box-2{
+    margin: auto;
+    margin-right: 20px;
+    border: 1px solid rgb(135, 119, 207);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+  .box-3{
+    margin: auto;
+    margin-right: 20px;
+    border: 1px solid rgb(34, 98, 124);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+  .box-4{
+    margin: auto;
+    margin-right: 20px;
+    border: 1px solid rgb(77, 117, 12);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+  .box-5{
+    margin: auto;
+    margin-top: 3rem;
+    margin-right: 20px;
+    border: 1px solid rgb(56, 28, 6);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+  .box-6{
+    margin: auto;
+    border: 1px solid rgba(16, 32, 58, 0.753);
+     display: inline-block;
+     border-radius: 20px;
+    padding: 10px;
+  }
+
+
+
+/* Skills Section */
+.skills {
+    margin-top: 7rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    row-gap: 0;
+    padding: 0 3rem;
+}
+
+/* Skills Heading */
+.skills h1 {
+    grid-column: 1 / -1;
+    font-size: 50px;
+    color: #E8E6E1;
+    margin: 0 0 3rem 0;
+}
+
+/* Left and Right Sections */
+.skills-left-section,
+.skills-right-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Individual Skill Boxes */
+.frontend {
+    border: 1px solid rgb(70, 75, 82);
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+   
+}
+
+.frontend h2 {
+    color: #747169;
+    font-size: 30px;
+    margin: 0 0 25px 0;
+}
+
+
+.frontend p {
+    color: #747169;
+    display: inline-block;
+    margin: 5px 8px 5px 0;
+    padding: 8px 12px;
+    border: 1px solid rgb(70, 75, 82);
+    border-radius: 6px;
+    background-color: #1b1c1d;
+}
+ 
+
+
+
+
+
+/* PROJECTS */
+
+.projects{
+  margin-top: 10rem;  
+  margin-left: 3rem;
+  margin-right: 3rem;
+}
+
+.projects .card img{
+    margin-top: 10px;
+    height: 10em;
+    width: 20em;
+    
+    text-align: center;
+   
+}
+
+.projects .card{
+    display: flex;
+    display: inline-block;
+    border-radius: 20px;
+    background-color: #383734;
+    margin-right: 30px;
+    margin-top: 4rem;
+}
+
+.projects .card-content{
+    padding: 10px;
+}
+
+
+
+/* FOOTER */
+.footer{
+    margin-top: 12rem;
+    margin-bottom: 5rem;
+    display: flex;
+    
+
+}
+
+.footer-left-section,
+.footer-right-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.footer-right-section .form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Clean, even spacing without negative margins */
+}
+
+.footer-right-section .form label {
+    color: #E8E6E1;
+    font-size: 14px;
+    margin-bottom: -4px; /* Keeps the label slightly closer to its own input */
+}
+
+.footer-right-section .form input,
+.footer-right-section .form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #1d1c1b;
+    color: #E8E6E1;
+    border: 1px solid #777;
+    border-radius: 12px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.footer-right-section .form input {
+    height: 45px;
+}
+
+.footer-right-section .form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.footer-right-section .form input::placeholder,
+.footer-right-section .form textarea::placeholder {
+    color: #969288;
+    opacity: 1;
+}
+
+.footer-right-section .form button {
+    margin-top: 8px;
+    height: 3rem;
+    background-color: #E8E6E1;
+    color: #1d1c1b;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+/* Education */
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 10px;
+        gap: 10px;
+        flex-direction: row;
+    }
+
+    .toggle {
+        height: 50px;
+        width: 45px;
+    }
+
+    .mylogo {
+        height: 38px;
+        width: 38px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .links a {
+        font-size: 12px;
+    }
+
+    .resumeDownloadLink {
+        padding: 7px;
+    }
+
+    /* Profile section */
+
+    #profile {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .left-section,
+    .right-section {
+        width: auto;
+        margin: 0 20px;
+    }
+
+    .myProfile {
+        height: 8rem;
+        width: 8rem;
+    }
+
+    .right-section p {
+        font-size: 16px !important;
+    }
+
+    .info {
+        flex-wrap: wrap;
+    }
+
+    #profile a {
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+}
+
+
+/* CSS for Mobile Phones */
+
+@media (max-width: 360px) {
+
+    header {
+        padding: 8px 5px;
+    }
+
+    .links {
+        gap: 7px;
+    }
+
+    .links a {
+        font-size: 11px;
+    }
+
+    .resumeDownloadLink {
+        padding: 5px;
+    }
+
+}
+
+
+
+
+/* tablet responsiveness */
+
+@media (max-width: 768px) {
+
+    body main,
+    body footer {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    /* navbar */
+
+    header {
+        padding: 10px 15px;
+    }
+
+    .links {
+        gap: 12px;
+    }
+
+    .links a {
+        font-size: 14px;
+    }
+
+    /* profile */
+
+    #profile {
+        gap: 20px;
+    }
+
+    .left-section {
+        margin-left: 0;
+    }
+
+    .right-section {
+        margin-right: 0;
+    }
+
+    .myProfile {
+        height: 8rem;
+        width: 8rem;
+    }
+
+    /* skills */
+
+    .skills {
+        padding: 0 1rem;
+        column-gap: 1.5rem;
+    }
+
+    .frontend {
+        padding: 20px;
+    }
+
+    .frontend h2 {
+        font-size: 24px;
+    }
+
+    .frontend p {
+        font-size: 13px;
+    }
+
+    /* PROJECTS */
+
+    .projects {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .projects .card {
+        margin-right: 10px;
+    }
+
+    .projects .card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        gap: 30px;
+    }
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+
+    body main,
+    body footer {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    /* navbar*/
+
+    header {
+        min-height: 70px;
+        padding: 8px 5px;
+        gap: 8px;
+    }
+
+    .toggle {
+        height: 42px;
+        width: 42px;
+    }
+
+    .mylogo {
+        height: 38px;
+        width: 38px;
+    }
+
+    .para {
+        font-size: 9px;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .links a {
+        font-size: 11px;
+    }
+
+    .resumeDownloadLink {
+        padding: 6px;
+        border-radius: 8px;
+    }
+
+    /* sidebar */
+
+    .slide {
+        width: 200px;
+    }
+
+    /* profile section*/
+
+    #profile {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .left-section {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        margin-left: 10px;
+    }
+
+    .right-section {
+        width: 100%;
+        margin: 0;
+    }
+
+    .myProfile {
+        height: 120px;
+        width: 120px;
+    }
+
+    .right-section p {
+        font-size: 14px !important;
+        line-height: 1.7;
+    }
+
+    .info {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .info h4 {
+        font-size: 14px;
+    }
+
+    #profile a {
+        display: inline-block;
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+
+    /* Image slider */
+
+    #projects .project-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 8px;
+    }
+
+    #projects img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: contain;
+    }
+
+    #projects .project-controls {
+        gap: 15px;
+    }
+
+    #projects button {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    /* HOW I BUILD APP BOXES */
+
+    .box-1,
+    .box-2,
+    .box-3,
+    .box-4,
+    .box-5,
+    .box-6 {
+        margin: 8px 5px;
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    /* SKILLS SECTION */
+
+    .skills {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 5rem;
+        padding: 0;
+    }
+
+    .skills h1 {
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+
+    .skills-left-section,
+    .skills-right-section {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .frontend {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .frontend h2 {
+        font-size: 23px;
+        margin-bottom: 18px;
+    }
+
+    .frontend p {
+        font-size: 12px;
+        padding: 7px 10px;
+        margin: 4px 3px;
+    }
+
+    /* PROJECTS SECTION */
+
+    .projects {
+        margin-top: 6rem;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .projects .card {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 25px 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .projects .card img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .projects .card-content {
+        padding: 10px 5px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        flex-direction: column;
+        gap: 35px;
+        margin-top: 6rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-left-section,
+    .footer-right-section {
+        width: 100%;
+    }
+
+    .footer-left-section h1 {
+        font-size: 38px !important;
+    }
+
+    .footer-right-section .form {
+        width: 100%;
+    }
+
+    .footer-right-section .form input,
+    .footer-right-section .form textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .footer-right-section .form textarea {
+        height: 120px;
+    }
+
+}
+
+
+/* Small Mobile Screen */
+
+@media (max-width: 360px) {
+
+    body main,
+    body footer {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    header {
+        padding: 8px 3px;
+    }
+
+    .mylogo {
+        height: 34px;
+        width: 34px;
+    }
+
+    .links {
+        gap: 5px;
+    }
+
+    .links a {
+        font-size: 10px;
+    }
+
+    .resumeDownloadLink {
+        padding: 5px;
+    }
+
+    .skills h1 {
+        font-size: 30px;
+    }
+
+    .frontend {
+        padding: 15px 10px;
+    }
+
+    .frontend h2 {
+        font-size: 20px;
+    }
+
+    .projects .card {
+        padding: 7px;
+    }
+
+    .footer-left-section h1 {
+        font-size: 32px !important;
+    }
+
+}
