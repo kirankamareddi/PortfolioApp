@@ -11,7 +11,7 @@ body main,footer{
 
 
 
-/* NAVBAR */
+/* navbar */
 * {
     box-sizing: border-box;
 }
@@ -114,7 +114,7 @@ input {
     padding-left: 8px;
 }
 
-/* OPEN SIDEBAR */
+/* Open Sidebar */
 
 input:checked ~ .slide {
     transform: translateX(0);
@@ -169,7 +169,7 @@ input:checked ~ .slide {
 }
 
 
-/* PROFILE SECTION */
+/* Profile Section */
 
 #profile {
     display: flex;
@@ -278,7 +278,7 @@ input:checked ~ .slide {
   }
 
 
-  /* How i build app */
+  /* how i build app*/
   .box-1{
     margin: auto;
     margin-right: 20px;
@@ -345,7 +345,7 @@ input:checked ~ .slide {
     padding: 0 3rem;
 }
 
-/* Skills Heading */
+
 .skills h1 {
     grid-column: 1 / -1;
     font-size: 50px;
@@ -396,7 +396,7 @@ input:checked ~ .slide {
 
 
 
-/* PROJECTS */
+/* Projects */
 
 .projects{
   margin-top: 10rem;  
@@ -428,7 +428,7 @@ input:checked ~ .slide {
 
 
 
-/* FOOTER */
+/* Footer */
 .footer{
     margin-top: 12rem;
     margin-bottom: 5rem;
@@ -504,100 +504,31 @@ input:checked ~ .slide {
 
 /* Education */
 
-/* MOBILE RESPONSIVENESS */
 
-@media (max-width: 480px) {
+/* GLOBAL RESPONSIVENESS */
 
-    header {
-        padding: 10px;
-        gap: 10px;
-        flex-direction: row;
-    }
+* {
+    box-sizing: border-box;
+}
 
-    .toggle {
-        height: 50px;
-        width: 45px;
-    }
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
 
-    .mylogo {
-        height: 38px;
-        width: 38px;
-    }
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
 
-    .links {
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 10px;
-    }
-
-    .links a {
-        font-size: 12px;
-    }
-
-    .resumeDownloadLink {
-        padding: 7px;
-    }
-
-    /* Profile section */
-
-    #profile {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .left-section,
-    .right-section {
-        width: auto;
-        margin: 0 20px;
-    }
-
-    .myProfile {
-        height: 8rem;
-        width: 8rem;
-    }
-
-    .right-section p {
-        font-size: 16px !important;
-    }
-
-    .info {
-        flex-wrap: wrap;
-    }
-
-    #profile a {
-        display: inline-block;
-        margin-bottom: 8px;
-    }
-
+img {
+    max-width: 100%;
 }
 
 
-/* CSS for Mobile Phones */
-
-@media (max-width: 360px) {
-
-    header {
-        padding: 8px 5px;
-    }
-
-    .links {
-        gap: 7px;
-    }
-
-    .links a {
-        font-size: 11px;
-    }
-
-    .resumeDownloadLink {
-        padding: 5px;
-    }
-
-}
-
-
-
-
-/* tablet responsiveness */
+/* Tablet Responsiveness */
 
 @media (max-width: 768px) {
 
@@ -606,8 +537,6 @@ input:checked ~ .slide {
         margin-left: 1.5rem;
         margin-right: 1.5rem;
     }
-
-    /* navbar */
 
     header {
         padding: 10px 15px;
@@ -636,8 +565,8 @@ input:checked ~ .slide {
     }
 
     .myProfile {
-        height: 8rem;
         width: 8rem;
+        height: 8rem;
     }
 
     /* skills */
@@ -668,22 +597,26 @@ input:checked ~ .slide {
 
     .projects .card {
         margin-right: 10px;
+        max-width: 100%;
     }
 
     .projects .card img {
+        width: 100%;
         max-width: 100%;
         height: auto;
     }
 
-    /* FOOTER */
+    /* footer */
 
     .footer {
         gap: 30px;
     }
+
 }
 
 
-/* Mobile responsiveness */
+/* mobile responsiveness */
+
 @media (max-width: 480px) {
 
     body main,
@@ -692,9 +625,10 @@ input:checked ~ .slide {
         margin-right: 15px;
     }
 
-    /* navbar*/
+    /* navbar */
 
     header {
+        width: 100%;
         min-height: 70px;
         padding: 8px 5px;
         gap: 8px;
@@ -703,6 +637,7 @@ input:checked ~ .slide {
     .toggle {
         height: 42px;
         width: 42px;
+        flex-shrink: 0;
     }
 
     .mylogo {
@@ -720,6 +655,7 @@ input:checked ~ .slide {
         justify-content: flex-end;
         align-items: center;
         gap: 8px;
+        min-width: 0;
     }
 
     .links a {
@@ -731,28 +667,30 @@ input:checked ~ .slide {
         border-radius: 8px;
     }
 
-    /* sidebar */
+    /* SIDEBAR */
 
     .slide {
         width: 200px;
     }
 
-    /* profile section*/
+    /* profile */
 
     #profile {
+        width: 100%;
         flex-direction: column;
         gap: 25px;
     }
 
     .left-section {
         width: 100%;
+        min-width: 0;
         margin: 0;
         justify-content: center;
-        margin-left: 10px;
     }
 
     .right-section {
         width: 100%;
+        min-width: 0;
         margin: 0;
     }
 
@@ -781,7 +719,13 @@ input:checked ~ .slide {
         margin-bottom: 8px;
     }
 
-    /* Image slider */
+    /* image slider */
+
+    #projects {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
 
     #projects .project-card {
         width: 100%;
@@ -791,6 +735,7 @@ input:checked ~ .slide {
 
     #projects img {
         width: 100%;
+        max-width: 100%;
         aspect-ratio: 16 / 10;
         object-fit: contain;
     }
@@ -805,7 +750,7 @@ input:checked ~ .slide {
         font-size: 17px;
     }
 
-    /* HOW I BUILD APP BOXES */
+    /* how i build apps */
 
     .box-1,
     .box-2,
@@ -813,16 +758,20 @@ input:checked ~ .slide {
     .box-4,
     .box-5,
     .box-6 {
-        margin: 8px 5px;
+        max-width: 100%;
+        margin: 8px 3px;
         padding: 8px;
         font-size: 12px;
     }
 
-    /* SKILLS SECTION */
+    /* skills */
 
     .skills {
         display: grid;
-        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        grid-template-columns: minmax(0, 1fr);
         gap: 25px;
         margin-top: 5rem;
         padding: 0;
@@ -836,11 +785,13 @@ input:checked ~ .slide {
     .skills-left-section,
     .skills-right-section {
         width: 100%;
+        min-width: 0;
         gap: 20px;
     }
 
     .frontend {
         width: 100%;
+        min-width: 0;
         padding: 20px 15px;
     }
 
@@ -855,9 +806,11 @@ input:checked ~ .slide {
         margin: 4px 3px;
     }
 
-    /* PROJECTS SECTION */
+    /* projects */
 
     .projects {
+        width: 100%;
+        max-width: 100%;
         margin-top: 6rem;
         margin-left: 0;
         margin-right: 0;
@@ -869,7 +822,6 @@ input:checked ~ .slide {
         max-width: 100%;
         margin: 25px 0;
         padding: 10px;
-        box-sizing: border-box;
     }
 
     .projects .card img {
@@ -884,9 +836,11 @@ input:checked ~ .slide {
         padding: 10px 5px;
     }
 
-    /* FOOTER */
+    /* footer */
 
     .footer {
+        width: 100%;
+        max-width: 100%;
         flex-direction: column;
         gap: 35px;
         margin-top: 6rem;
@@ -895,7 +849,8 @@ input:checked ~ .slide {
 
     .footer-left-section,
     .footer-right-section {
-        width: 100%;
+        width: 90%;
+        min-width: 0;
     }
 
     .footer-left-section h1 {
@@ -904,6 +859,7 @@ input:checked ~ .slide {
 
     .footer-right-section .form {
         width: 100%;
+        min-width: 0;
     }
 
     .footer-right-section .form input,
@@ -919,7 +875,7 @@ input:checked ~ .slide {
 }
 
 
-/* Small Mobile Screen */
+/* small mobile phones */
 
 @media (max-width: 360px) {
 
