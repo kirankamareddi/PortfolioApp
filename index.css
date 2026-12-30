@@ -239,7 +239,8 @@ input:checked ~ .slide {
 
 /* Slider of Images */
  #projects .project-card {
-    max-width: 450px;
+    width: 100%;
+    max-width: 650px;
     margin: 0 auto;
     padding: 16px;
     
@@ -247,6 +248,7 @@ input:checked ~ .slide {
 
   #projects img {
     width: 100%;
+    height: 380px;
     aspect-ratio: 16 / 10;
     object-fit: contain;
     display: block;
